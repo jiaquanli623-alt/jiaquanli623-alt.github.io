@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M-POWER GARAGE｜BMW 性能改裝部品專賣</title>
+<meta name="description" content="BMW M3、M4、3 系列、4 系列性能改裝部品：鍛造輪圈、碳纖維空力套件、煞車、避震、排氣與進氣系統。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Archivo:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0c10;--panel:#12161e;--panel2:#171c26;--line:#242c3a;--text:#f2f5f9;--muted:#9aa7b8;--blue:#2e9bff;--mblue:#51a7d5;--mdark:#1c3f94;--red:#e22739;--gold:#ffb81c;--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1240px,92%);margin:0 auto}
+.mstripe{height:5px;background:linear-gradient(90deg,var(--mblue) 0 33%,var(--mdark) 33% 66%,var(--red) 66% 100%)}
+.topbar{background:#05070a;color:var(--muted);font-size:.82rem;padding:.45rem 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:50;background:rgba(10,12,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:2rem;padding:1rem 0}
+.logo{font-family:Archivo,sans-serif;font-weight:900;font-size:1.35rem;letter-spacing:.04em;white-space:nowrap}
+.logo span{color:var(--blue)}
+.logo small{display:block;font-family:"Noto Sans TC";font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.35em}
+nav.links{display:flex;gap:1.6rem;font-weight:500}
+nav.links a:hover{color:var(--blue)}
+.nav-actions{margin-left:auto;display:flex;align-items:center;gap:.8rem}
+.searchbox{display:flex;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem}
+.searchbox input{background:none;border:0;outline:0;color:var(--text);width:150px;font:inherit;font-size:.9rem}
+.cart-btn{position:relative;background:var(--blue);border:0;color:#fff;font:inherit;font-weight:700;padding:.55rem 1.1rem;border-radius:999px;cursor:pointer}
+.cart-btn:hover{background:#1786ea}
+.cart-count{position:absolute;top:-7px;right:-7px;background:var(--red);color:#fff;font-size:.72rem;font-weight:900;min-width:20px;height:20px;border-radius:999px;display:grid;place-items:center;padding:0 5px}
+.hero{position:relative;min-height:560px;display:flex;align-items:center;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,13,.94) 0%,rgba(5,8,13,.72) 46%,rgba(5,8,13,.08) 78%)}
+.hero .wrap{position:relative;z-index:2;padding:4.5rem 0}
+.eyebrow{color:var(--mblue);font-weight:900;letter-spacing:.3em;font-size:.8rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.12;font-weight:900;margin:.7rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p{color:#d5dde8;max-width:560px;font-size:1.05rem}
+.hero-cta{display:flex;gap:1rem;margin-top:1.8rem;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:900;padding:.85rem 1.8rem;border-radius:999px;border:0;cursor:pointer;font:inherit}
+.btn:hover{background:#1786ea}
+.btn.ghost{background:transparent;border:1px solid #5b6b80;color:#fff}
+.btn.ghost:hover{border-color:#fff}
+.hero-stats{display:flex;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap}
+.hero-stats b{font-family:Archivo;font-size:1.5rem;display:block}
+.hero-stats span{color:var(--muted);font-size:.85rem}
+section{padding:4.2rem 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:900}
+.sec-head p{color:var(--muted)}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.cat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;cursor:pointer;transition:.2s;text-align:left;color:var(--text);font:inherit}
+.cat:hover{border-color:var(--blue);transform:translateY(-3px)}
+.cat b{font-size:1.08rem;display:block}
+.cat span{color:var(--muted);font-size:.88rem}
+.cat .num{font-family:Archivo;color:var(--blue);font-weight:900;font-size:1.4rem}
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:.5rem 1.15rem;border-radius:999px;cursor:pointer;font:inherit;font-weight:500}
+.chip.active{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:900}
+.toolbar select{margin-left:auto;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#35435a;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.card .pic{position:relative;aspect-ratio:4/3;overflow:hidden;background:#000;cursor:pointer}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .pic img{transform:scale(1.06)}
+.badge{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;font-size:.75rem;font-weight:900;padding:.25rem .65rem;border-radius:6px}
+.badge.blue{background:var(--mdark)}
+.card .body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card .brand{color:var(--mblue);font-size:.78rem;font-weight:900;letter-spacing:.18em}
+.card h3{font-size:1.12rem;line-height:1.4;cursor:pointer}
+.card h3:hover{color:var(--blue)}
+.fit{color:var(--muted);font-size:.86rem}
+.stars{color:var(--gold);font-size:.9rem}
+.stars span{color:var(--muted)}
+.price-row{margin-top:auto;padding-top:.7rem;display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.price{font-family:Archivo;font-size:1.45rem;font-weight:900}
+.price small{font-size:.8rem;color:var(--muted);font-weight:600}
+.old{color:var(--muted);text-decoration:line-through;font-size:.92rem}
+.stock{font-size:.82rem;color:#3ddc84}
+.stock.low{color:var(--gold)}
+.card .actions{display:flex;gap:.6rem;margin-top:.8rem}
+.add{flex:1;background:var(--blue);color:#fff;border:0;border-radius:10px;padding:.75rem;font:inherit;font-weight:900;cursor:pointer}
+.add:hover{background:#1786ea}
+.detail{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:.75rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:3rem 0}
+.fitment{background:linear-gradient(135deg,#101a2c,#0d1420);border:1px solid var(--line);border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.1fr 1.6fr;gap:2rem;align-items:center}
+.fitment h2{font-size:1.8rem;font-weight:900}
+.fitment p{color:var(--muted)}
+.fit-form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:.7rem}
+.fit-form select{background:#0a0f18;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:.8rem;font:inherit}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.service{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.service b{display:block;margin-bottom:.4rem;font-size:1.05rem}
+.service p{color:var(--muted);font-size:.92rem}
+.service .ic{font-family:Archivo;font-weight:900;color:var(--blue);font-size:1.5rem;margin-bottom:.6rem}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.review p{color:#d5dde8;margin:.6rem 0 1rem}
+.review .who{color:var(--muted);font-size:.88rem}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;margin-bottom:.7rem}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin-top:.6rem}
+footer{background:#05070a;border-top:1px solid var(--line);padding:3rem 0 2rem;color:var(--muted);font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer b{color:var(--text);display:block;margin-bottom:.7rem}
+footer li{list-style:none;margin:.35rem 0}
+footer a:hover{color:var(--blue)}
+.disclaimer{border-top:1px solid var(--line);padding-top:1.2rem;font-size:.8rem;color:#6b7889}
+.drawer-mask{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:80;opacity:0;pointer-events:none;transition:.25s}
+.drawer-mask.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,92vw);background:var(--panel);z-index:90;transform:translateX(105%);transition:.3s;display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 1.4rem;border-bottom:1px solid var(--line)}
+.drawer-head b{font-size:1.15rem}
+.x{background:none;border:0;color:var(--text);font-size:1.4rem;cursor:pointer;line-height:1}
+.cart-items{flex:1;overflow:auto;padding:1rem 1.4rem;display:flex;flex-direction:column;gap:1rem}
+.cart-item{display:flex;gap:.9rem}
+.cart-item img{width:78px;height:64px;object-fit:cover;border-radius:10px}
+.cart-item b{font-size:.95rem;line-height:1.35;display:block}
+.cart-item .cp{color:var(--blue);font-weight:900}
+.qty{display:inline-flex;align-items:center;gap:.55rem;margin-top:.3rem}
+.qty button{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer;font:inherit}
+.remove{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;font-size:.85rem;margin-left:.6rem}
+.remove:hover{color:var(--red)}
+.drawer-foot{border-top:1px solid var(--line);padding:1.2rem 1.4rem}
+.drawer-foot .row{display:flex;justify-content:space-between;margin:.3rem 0;color:var(--muted)}
+.drawer-foot .total{color:var(--text);font-size:1.2rem;font-weight:900}
+.checkout{width:100%;margin-top:.9rem}
+.modal-mask{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:100;display:none;place-items:center;padding:1rem}
+.modal-mask.open{display:grid}
+.modal{background:var(--panel);border:1px solid var(--line);border-radius:20px;max-width:860px;width:100%;max-height:92dvh;overflow:auto;display:grid;grid-template-columns:1fr 1fr}
+.modal img{width:100%;height:100%;object-fit:cover;min-height:320px}
+.modal .mbody{padding:1.8rem}
+.modal h3{font-size:1.5rem;line-height:1.35;margin:.4rem 0}
+.modal .desc{color:var(--muted);margin:.8rem 0}
+.modal ul{margin:0 0 1rem 1.1rem;color:#d5dde8}
+.modal .close-row{display:flex;justify-content:flex-end}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,80px);background:#1d2635;border:1px solid var(--blue);color:#fff;padding:.8rem 1.4rem;border-radius:999px;z-index:120;transition:.3s;font-weight:700;box-shadow:0 14px 34px rgba(0,0,0,.5);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:960px){nav.links{display:none}.grid{grid-template-columns:repeat(2,1fr)}.cats,.services{grid-template-columns:repeat(2,1fr)}.reviews{grid-template-columns:1fr}.fitment{grid-template-columns:1fr}.fit-form{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}.modal{grid-template-columns:1fr}.modal img{max-height:300px}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.searchbox{display:none}.hero{min-height:500px}.fit-form{grid-template-columns:1fr}.toolbar select{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="mstripe"></div>
+<div class="topbar"><div class="wrap"><span>全台滿 NT$30,000 免運費｜專業安裝工資 9 折</span><span>營業時間 週一至週六 10:00–19:00</span></div></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">M-POWER <span>GARAGE</span><small>BMW PERFORMANCE PARTS</small></a>
+    <nav class="links">
+      <a href="#products">熱門商品</a><a href="#fitment">車款查詢</a><a href="#services">安裝服務</a><a href="#reviews">車主評價</a><a href="#faq">常見問題</a>
+    </nav>
+    <div class="nav-actions">
+      <label class="searchbox"><input id="searchInput" type="search" placeholder="搜尋部品…" aria-label="搜尋部品"></label>
+      <button class="cart-btn" id="openCart">購物車<span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <img class="bg" src="https://www.completecar.ie/img/galleries/13520/bmw_m4_cs_blue_2024_030.jpg" alt="藍色 BMW M4 CS 行駛於山路">
+  <div class="wrap">
+    <div class="eyebrow">BMW M PERFORMANCE 專門店</div>
+    <h1>讓你的 BMW<br>快得<em>理所當然</em></h1>
+    <p>鍛造輪圈、碳纖維空力套件、競技煞車與避震系統，專為 G80 M3、G82 M4 及 3／4 系列調校。原廠規格對應、專業技師安裝、完工道路測試。</p>
+    <div class="hero-cta"><a class="btn" href="#products">逛熱門部品</a><a class="btn ghost" href="#fitment">查詢我的車款</a></div>
+    <div class="hero-stats">
+      <div><b>12,800+</b><span>完工車輛</span></div>
+      <div><b>4.9 / 5</b><span>車主評分</span></div>
+      <div><b>2 年</b><span>部品保固</span></div>
+      <div><b>48 小時</b><span>快速出貨</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div><h2>依類別選購</h2><p>從操控、制動到外觀，一次到位</p></div></div>
+    <div class="cats">
+      <button class="cat" data-cat="操控"><span class="num">01</span><b>操控底盤</b><span>鍛造輪圈・絞牙避震</span></button>
+      <button class="cat" data-cat="制動"><span class="num">02</span><b>競技制動</b><span>多活塞卡鉗・浮動碟盤</span></button>
+      <button class="cat" data-cat="動力"><span class="num">03</span><b>動力聲浪</b><span>鈦合金排氣・碳纖維進氣</span></button>
+      <button class="cat" data-cat="外觀內裝"><span class="num">04</span><b>外觀內裝</b><span>碳纖維套件・賽車椅</span></button>
+    </div>
+  </div>
+</section>
+
+<section id="products" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>熱門改裝部品</h2><p>價格含稅，安裝工資另計；下單前可先確認車款相容性</p></div></div>
+    <div class="toolbar" id="toolbar">
+      <button class="chip active" data-cat="全部">全部</button>
+      <button class="chip" data-cat="操控">操控底盤</button>
+      <button class="chip" data-cat="制動">競技制動</button>
+      <button class="chip" data-cat="動力">動力聲浪</button>
+      <button class="chip" data-cat="外觀內裝">外觀內裝</button>
+      <select id="sortSelect" aria-label="排序方式">
+        <option value="hot">依熱門程度</option>
+        <option value="priceAsc">價格：低到高</option>
+        <option value="priceDesc">價格：高到低</option>
+        <option value="rating">依評價</option>
+      </select>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </div>
+</section>
+
+<section id="fitment" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="fitment">
+      <div><h2>不確定能不能裝？</h2><p>選擇你的車款與年式，我們立即幫你確認熱門部品的相容性，避免買錯規格。</p></div>
+      <form class="fit-form" id="fitForm">
+        <select id="fitModel" aria-label="車款"><option>G82 M4</option><option>G80 M3</option><option>G20 330i</option><option>G22 430i</option><option>F87 M2</option><option>G87 M2</option></select>
+        <select id="fitYear" aria-label="年式"><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option></select>
+        <select id="fitPart" aria-label="部品"><option>鍛造輪圈</option><option>煞車套件</option><option>排氣系統</option><option>避震系統</option><option>碳纖維套件</option></select>
+        <button class="btn" type="submit">查詢相容性</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>安裝與售後服務</h2><p>買部品只是開始，調校正確才是性能</p></div></div>
+    <div class="services">
+      <div class="service"><div class="ic">01</div><b>原廠技師安裝</b><p>BMW 認證技師施工，扭力值依原廠手冊，完工附施工紀錄與照片。</p></div>
+      <div class="service"><div class="ic">02</div><b>四輪定位調校</b><p>避震與輪圈安裝後免費基礎定位，可加購賽道取向 camber 設定。</p></div>
+      <div class="service"><div class="ic">03</div><b>兩年保固</b><p>部品本體保固兩年，施工保固一年，全台合作店家皆可回廠檢修。</p></div>
+      <div class="service"><div class="ic">04</div><b>分期零利率</b><p>滿 NT$30,000 可享 3／6／12 期零利率，支援主要銀行信用卡。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>車主評價</h2><p>來自已完工車主的真實回饋</p></div></div>
+    <div class="reviews">
+      <div class="review"><div class="stars">★★★★★</div><p>「G82 換上鍛造輪圈加絞牙避震，轉向反應完全不一樣，山路信心大增，定位數據也給得很完整。」</p><div class="who">陳先生・G82 M4 Competition</div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>「鈦合金排氣聲浪低沉不吵，高速巡航沒有共鳴。預約到完工只花一天，施工照片全程回報。」</p><div class="who">林小姐・G80 M3 Touring</div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>「煞車套件在麗寶連跑五圈腳感依然穩定，技師還順便幫我檢查來令片與煞車油含水量，很專業。」</p><div class="who">王先生・G87 M2</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>常見問題</h2></div></div>
+    <details><summary>改裝會影響原廠保固嗎？</summary><p>部品本身享有本店兩年保固。原廠保固依各經銷商認定而異，建議保留原廠零件，我們可協助回覆原廠規格。</p></details>
+    <details><summary>下單後多久可以安裝？</summary><p>現貨部品 48 小時內出貨，預約安裝通常安排在 3–5 個工作天內；特殊訂製輪圈交期約 6–8 週。</p></details>
+    <details><summary>可以只買部品、不安裝嗎？</summary><p>可以，全台宅配到府，滿 NT$30,000 免運費。煞車與避震類建議由專業店家安裝並做定位。</p></details>
+    <details><summary>價格包含安裝工資嗎？</summary><p>網站標價為部品含稅價。安裝工資依項目約 NT$2,000–12,000，下單時可一併預約並享 9 折。</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><b>M-POWER GARAGE</b><p>BMW 性能改裝部品專賣與安裝<br>台北市內湖區示範路 88 號<br>電話 (02) 1234-5678<br>service@mpower-garage.example</p></div>
+      <div><b>選購</b><ul><li><a href="#products">熱門商品</a></li><li><a href="#fitment">車款查詢</a></li><li><a href="#services">安裝服務</a></li></ul></div>
+      <div><b>客服</b><ul><li><a href="#faq">常見問題</a></li><li><a href="#reviews">車主評價</a></li><li><a href="#faq">保固說明</a></li></ul></div>
+      <div><b>營業時間</b><ul><li>週一至週六 10:00–19:00</li><li>週日公休</li><li>安裝採預約制</li></ul></div>
+    </div>
+    <p class="disclaimer">本站為課堂作業示範網站，非實際營業之商店；商品價格、庫存與圖片僅供展示，無法完成真實交易。BMW、M3、M4 等商標屬其各自所有者所有。</p>
+  </div>
+</footer>
+
+<div class="drawer-mask" id="drawerMask"></div>
+<aside class="drawer" id="cartDrawer" aria-label="購物車">
+  <div class="drawer-head"><b>購物車</b><button class="x" id="closeCart" aria-label="關閉購物車">×</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="row"><span>小計</span><span id="cartSubtotal">NT$0</span></div>
+    <div class="row"><span>運費（滿 NT$30,000 免運）</span><span id="cartShipping">NT$0</span></div>
+    <div class="row total"><span>總計</span><span id="cartTotal">NT$0</span></div>
+    <button class="btn checkout" id="checkoutBtn">前往結帳</button>
+  </div>
+</aside>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true">
+    <img id="modalImg" src="" alt="">
+    <div class="mbody">
+      <div class="close-row"><button class="x" id="closeModal" aria-label="關閉">×</button></div>
+      <div class="brand" id="modalBrand" style="color:var(--mblue);font-weight:900;letter-spacing:.18em;font-size:.8rem"></div>
+      <h3 id="modalTitle"></h3>
+      <div class="stars" id="modalStars"></div>
+      <p class="desc" id="modalDesc"></p>
+      <ul id="modalSpecs"></ul>
+      <div class="price-row"><span class="price" id="modalPrice"></span><span class="old" id="modalOld"></span></div>
+      <p class="fit" id="modalFit" style="margin:.4rem 0 1rem"></p>
+      <button class="btn" id="modalAdd" style="width:100%">加入購物車</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const PRODUCTS=[
+{id:1,brand:"APEX FORGED",name:"AF-7 單片鍛造輪圈 19 吋（四顆一組）",cat:"操控",price:128000,old:148000,rating:4.9,reviews:214,stock:6,badge:"熱銷",fit:"適用 G80 M3 / G82 M4 / G87 M2",img:"https://cdn.sanity.io/images/c8ihu5xk/preview/41bc71091f8df7ebfa65eef59c40b3d9a9a5f67f-1800x1201.jpg?auto=format&w=960&q=80&fit=min",desc:"6061-T6 鋁合金單片鍛造，單顆僅 8.9 kg，比原廠輕 3.2 kg，簧下重量大幅降低。",specs:["19×9.5J / 19×10.5J 前後配","ET20 / ET22 專用規格","消光古銅／霧黑兩色","附鍛造中心蓋與氣嘴"]},
+{id:2,brand:"CARBONWORKS",name:"乾式碳纖維 GT 尾翼（可調角度）",cat:"外觀內裝",price:68800,old:79000,rating:4.8,reviews:96,stock:4,badge:"新品",fit:"適用 G82 M4 / G80 M3",img:"https://images.squarespace-cdn.com/content/v1/618b7ca1ac353a6aa0f1fd8d/1638262584420-VD9L1FIFLO2B1FNJOCDP/G8M+WING+1.jpg?format=2500w",desc:"航太級乾式碳纖維熱壓成型，重量僅 3.4 kg，高速下壓力最高提升 85 kg。",specs:["3K 斜紋碳纖維","角度三段可調","專用腳座免鑽孔安裝","UV 抗黃化金油"]},
+{id:3,brand:"STOPFORCE",name:"前六活塞競技煞車套件 400mm 浮動碟",cat:"制動",price:158000,old:178000,rating:5.0,reviews:167,stock:3,badge:"賽道推薦",fit:"適用 G80 M3 / G82 M4 / G20 330i",img:"https://storage.googleapis.com/images.e-drive.com.ua/s45ss96b58699a1a.webp",desc:"鍛造六活塞卡鉗搭配 400mm 打孔浮動碟，連續重煞不熱衰，腳感線性扎實。",specs:["前 400mm / 後 380mm","競技來令片含街道配方","金屬煞車油管一併附上","卡鉗紅／黃／藍三色"]},
+{id:4,brand:"TITAN EXHAUST",name:"鈦合金中尾段排氣（電子閥門）",cat:"動力",price:118000,old:135000,rating:4.9,reviews:188,stock:5,badge:"熱銷",fit:"適用 G82 M4 / G80 M3（S58）",img:"https://forzaaa.com/cdn/shop/products/SLS_AMG_6.2NA_2011_3_1417x.jpg?v=1603167197",desc:"全鈦合金管身減重 11 kg，閥門開啟聲浪高亢、關閉巡航安靜無共鳴。",specs:["Grade 2 純鈦管身","原廠閥門馬達直上","燒鈦藍尾飾管","馬力約 +12 hp（實測）"]},
+{id:5,brand:"KW STYLE",name:"32 段阻尼可調絞牙避震器",cat:"操控",price:72000,old:85000,rating:4.8,reviews:142,stock:8,badge:"",fit:"適用 G20 / G22 / G80 / G82",img:"https://ic.carid.com/articles/coilovers-are-pricey-why-would-i-spend-my-money-for-them/coilovers-ic_0.jpg",desc:"複筒式設計兼顧街道舒適與賽道支撐，車高與阻尼獨立調整，附專用調整工具。",specs:["32 段回彈阻尼可調","車高降低 15–40mm","不鏽鋼筒身防鏽","安裝含基礎四輪定位"]},
+{id:6,brand:"CARBONWORKS",name:"碳纖維 LED 方向盤（換檔燈）",cat:"外觀內裝",price:45800,old:52000,rating:4.7,reviews:88,stock:10,badge:"",fit:"適用 G 世代全車系",img:"https://www.thecarbonindustries.com/cdn/shop/files/l_50f192d1-c7f3-444f-94fd-6e96d611f226.jpg?v=1708156337&width=1024",desc:"碳纖維盤體配 Alcantara 麂皮握把，上方 LED 換檔提示燈與水溫／轉速顯示。",specs:["保留原廠氣囊與按鍵","LED 轉速燈可自訂","紅／藍／白回正線","免剪線直上安裝"]},
+{id:7,brand:"RECARO STYLE",name:"碳纖維賽車桶椅（單張）",cat:"外觀內裝",price:88000,old:98000,rating:4.9,reviews:57,stock:2,badge:"限量",fit:"適用 G87 M2 / G82 M4",img:"https://rmcmiami.com/wp-content/uploads/2026/04/A7302541-Enhanced-NR.jpg",desc:"碳纖維椅殼僅 7.5 kg，包覆性與支撐性兼具，長途駕駛也不易疲勞。",specs:["FIA 認證規格椅殼","專用滑槽與腳架","支援四／六點式安全帶","黑／紅麂皮兩色"]},
+{id:8,brand:"EVENTURI STYLE",name:"碳纖維封閉式進氣系統",cat:"動力",price:52000,old:59000,rating:4.8,reviews:121,stock:7,badge:"",fit:"適用 S58 引擎（M3 / M4）",img:"https://race-centric.com/cdn/shop/files/eventuri-bmw-f95-x5m-s63-carbon-intake-system-installed-engine-bay-15.jpg?v=1776360659&width=823",desc:"封閉式碳纖維集氣箱降低進氣溫度，渦輪吸氣聲浪明顯，油門反應更跟腳。",specs:["乾式碳纖維集氣箱","高流量乾式濾芯可清洗","馬力約 +15 hp（實測）","免修改直上安裝"]},
+{id:9,brand:"CARBONWORKS",name:"碳纖維後下擾流 Diffuser",cat:"外觀內裝",price:38800,old:45000,rating:4.7,reviews:74,stock:9,badge:"新品",fit:"適用 G80 M3 / G82 M4",img:"https://cdn11.bigcommerce.com/s-gd6olw6/images/stencil/1280x1280/products/102117/329036/bmw-m3-m4-g80-g82-oem-m-power-style-carbon-fibre-rear-diffuser-XXIITUNING_efe06996-6def-474c-bdaa-7d14a088f9aa__78122.1742319241.jpg?c=2",desc:"M Performance 造型乾式碳纖維後下擾流，與原廠保桿密合，視覺戰鬥感拉滿。",specs:["3K 斜紋碳纖維","原廠卡扣位置直上","附安裝五金包","UV 抗黃化金油"]}
+];
+const fmt=n=>"NT$"+n.toLocaleString("zh-TW");
+let activeCat="全部",cart=JSON.parse(localStorage.getItem("mpg_cart")||"{}"),modalId=null;
+const grid=document.getElementById("productGrid");
+function stars(r,rev){return "★★★★★".slice(0,Math.round(r))+" <span>"+r.toFixed(1)+"（"+rev+" 則評價）</span>"}
+function render(){
+  const q=document.getElementById("searchInput").value.trim().toLowerCase();
+  const sort=document.getElementById("sortSelect").value;
+  let list=PRODUCTS.filter(p=>(activeCat==="全部"||p.cat===activeCat)&&(!q||(p.name+p.brand+p.fit).toLowerCase().includes(q)));
+  if(sort==="priceAsc")list.sort((a,b)=>a.price-b.price);
+  if(sort==="priceDesc")list.sort((a,b)=>b.price-a.price);
+  if(sort==="rating")list.sort((a,b)=>b.rating-a.rating);
+  if(sort==="hot")list.sort((a,b)=>b.reviews-a.reviews);
+  grid.innerHTML=list.length?list.map(p=>`
+  <article class="card">
+    <div class="pic" onclick="openModal(${p.id})"><img src="${p.img}" alt="${p.name}" loading="lazy">${p.badge?`<span class="badge ${p.badge==="新品"?"blue":""}">${p.badge}</span>`:""}</div>
+    <div class="body">
+      <div class="brand">${p.brand}</div>
+      <h3 onclick="openModal(${p.id})">${p.name}</h3>
+      <div class="fit">${p.fit}</div>
+      <div class="stars">${stars(p.rating,p.reviews)}</div>
+      <div class="price-row"><span class="price"><small>NT$</small>${p.price.toLocaleString()}</span><span class="old">${fmt(p.old)}</span></div>
+      <div class="stock ${p.stock<=3?"low":""}">${p.stock<=3?"僅剩 "+p.stock+" 組，欲購從速":"現貨供應，48 小時出貨"}</div>
+      <div class="actions"><button class="add" onclick="addToCart(${p.id})">加入購物車</button><button class="detail" onclick="openModal(${p.id})">詳情</button></div>
+    </div>
+  </article>`).join(""):'<div class="empty">找不到符合的部品，換個關鍵字試試。</div>';
+}
+function setCat(cat){activeCat=cat;document.querySelectorAll("#toolbar .chip").forEach(c=>c.classList.toggle("active",c.dataset.cat===cat));render()}
+document.querySelectorAll("#toolbar .chip").forEach(c=>c.onclick=()=>setCat(c.dataset.cat));
+document.querySelectorAll(".cat").forEach(c=>c.onclick=()=>{setCat(c.dataset.cat);document.getElementById("products").scrollIntoView({behavior:"smooth"})});
+document.getElementById("searchInput").addEventListener("input",render);
+document.getElementById("sortSelect").addEventListener("change",render);
+let toastTimer;
+function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2600)}
+function saveCart(){localStorage.setItem("mpg_cart",JSON.stringify(cart));renderCart()}
+function addToCart(id){cart[id]=(cart[id]||0)+1;saveCart();const p=PRODUCTS.find(x=>x.id===id);toast("已加入購物車："+p.name)}
+function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];saveCart()}
+function removeItem(id){delete cart[id];saveCart()}
+function renderCart(){
+  const items=Object.entries(cart).map(([id,qty])=>({p:PRODUCTS.find(x=>x.id==id),qty})).filter(x=>x.p);
+  document.getElementById("cartCount").textContent=items.reduce((s,x)=>s+x.qty,0);
+  const box=document.getElementById("cartItems");
+  box.innerHTML=items.length?items.map(({p,qty})=>`
+    <div class="cart-item"><img src="${p.img}" alt="${p.name}">
+      <div><b>${p.name}</b><span class="cp">${fmt(p.price)}</span>
+      <div class="qty"><button onclick="changeQty(${p.id},-1)" aria-label="減少">−</button><span>${qty}</span><button onclick="changeQty(${p.id},1)" aria-label="增加">＋</button>
+      <button class="remove" onclick="removeItem(${p.id})">移除</button></div></div>
+    </div>`).join(""):'<p style="color:var(--muted);text-align:center;padding:2rem 0">購物車是空的，去挑幾樣部品吧。</p>';
+  const sub=items.reduce((s,x)=>s+x.p.price*x.qty,0);
+  const ship=sub===0||sub>=30000?0:600;
+  document.getElementById("cartSubtotal").textContent=fmt(sub);
+  document.getElementById("cartShipping").textContent=ship===0?"免運費":fmt(ship);
+  document.getElementById("cartTotal").textContent=fmt(sub+ship);
+}
+const drawer=document.getElementById("cartDrawer"),mask=document.getElementById("drawerMask");
+function toggleCart(open){drawer.classList.toggle("open",open);mask.classList.toggle("open",open)}
+document.getElementById("openCart").onclick=()=>toggleCart(true);
+document.getElementById("closeCart").onclick=()=>toggleCart(false);
+mask.onclick=()=>toggleCart(false);
+document.getElementById("checkoutBtn").onclick=()=>{
+  if(!Object.keys(cart).length){toast("購物車是空的，先加入部品吧");return}
+  toast("這是課堂作業示範網站，無法完成真實結帳，感謝體驗！");
+};
+function openModal(id){
+  const p=PRODUCTS.find(x=>x.id===id);modalId=id;
+  document.getElementById("modalImg").src=p.img;document.getElementById("modalImg").alt=p.name;
+  document.getElementById("modalBrand").textContent=p.brand;
+  document.getElementById("modalTitle").textContent=p.name;
+  document.getElementById("modalStars").innerHTML=stars(p.rating,p.reviews);
+  document.getElementById("modalDesc").textContent=p.desc;
+  document.getElementById("modalSpecs").innerHTML=p.specs.map(s=>"<li>"+s+"</li>").join("");
+  document.getElementById("modalPrice").textContent=fmt(p.price);
+  document.getElementById("modalOld").textContent=fmt(p.old);
+  document.getElementById("modalFit").textContent=p.fit+"｜"+(p.stock<=3?"僅剩 "+p.stock+" 組":"現貨供應");
+  document.getElementById("modalMask").classList.add("open");
+}
+document.getElementById("closeModal").onclick=()=>document.getElementById("modalMask").classList.remove("open");
+document.getElementById("modalMask").addEventListener("click",e=>{if(e.target.id==="modalMask")e.target.classList.remove("open")});
+document.getElementById("modalAdd").onclick=()=>{addToCart(modalId);document.getElementById("modalMask").classList.remove("open");toggleCart(true)};
+document.getElementById("fitForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const m=document.getElementById("fitModel").value,y=document.getElementById("fitYear").value,part=document.getElementById("fitPart").value;
+  toast("查詢結果："+y+" "+m+" 可安裝"+part+"，建議預約安裝前再核對車身號碼規格。");
+});
+render();renderCart();
+</script>
+</body>
+</html>
